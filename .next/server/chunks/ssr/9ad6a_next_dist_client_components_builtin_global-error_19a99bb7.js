@@ -1,0 +1,3 @@
+module.exports=[28485,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(6202);a.n(d("[project]/Desktop/CertiChain/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},77271,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(6202);a.n(d("[project]/Desktop/CertiChain/node_modules/next/dist/client/components/builtin/global-error.js"))},43613,a=>{"use strict";a.i(28485);var b=a.i(77271);a.n(b)}];
+
+//# sourceMappingURL=9ad6a_next_dist_client_components_builtin_global-error_19a99bb7.js.map

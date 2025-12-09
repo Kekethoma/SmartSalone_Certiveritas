@@ -1,0 +1,3 @@
+{
+  "/api/webhooks/auth/route": "app/api/webhooks/auth/route.js"
+}

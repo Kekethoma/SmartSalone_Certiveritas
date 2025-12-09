@@ -1,0 +1,67 @@
+module.exports=[18622,(e,t,a)=>{t.exports=e.x("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js",()=>require("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js"))},56704,(e,t,a)=>{t.exports=e.x("next/dist/server/app-render/work-async-storage.external.js",()=>require("next/dist/server/app-render/work-async-storage.external.js"))},32319,(e,t,a)=>{t.exports=e.x("next/dist/server/app-render/work-unit-async-storage.external.js",()=>require("next/dist/server/app-render/work-unit-async-storage.external.js"))},24725,(e,t,a)=>{t.exports=e.x("next/dist/server/app-render/after-task-async-storage.external.js",()=>require("next/dist/server/app-render/after-task-async-storage.external.js"))},70406,(e,t,a)=>{t.exports=e.x("next/dist/compiled/@opentelemetry/api",()=>require("next/dist/compiled/@opentelemetry/api"))},93695,(e,t,a)=>{t.exports=e.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},31859,e=>{"use strict";e.i(43181);var t=e.i(69803),a=e.i(35807);async function r(e,r,i,o,n){try{let s=await (0,a.cookies)(),l=(0,t.createServerClient)("https://oswavocbtqknixenwnqz.supabase.co","eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9zd2F2b2NidHFrbml4ZW53bnF6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQzNzQzNjIsImV4cCI6MjA3OTk1MDM2Mn0.0pLlTYxm7FoERvBgK6wbiQhhHWIRU-PvL83s6PCIDuM",{cookies:{getAll:()=>s.getAll(),setAll:()=>{}}});await l.from("audit_logs").insert({user_id:e,action:r,target_type:i,target_id:o,details:n||null})}catch(e){console.error("[v0] Audit log error:",e)}}e.s(["logAction",()=>r])},2115,e=>{"use strict";async function t({to:e,type:t,data:a}){console.log(`[v0] 📧 Email Notification`),console.log(`To: ${e}`),console.log(`Type: ${t}`);let r="",i="";switch(t){case"welcome":r="Welcome to SmartSalone!",i=`Hi ${a.name},
+
+Welcome to SmartSalone! Your account as a ${a.role} has been successfully created.
+
+You can now access your dashboard and start using the platform.
+
+Best regards,
+SmartSalone Team`;break;case"university_pending":r="University Registration Pending Approval",i=`Hi ${a.name},
+
+Your university "${a.universityName}" has been registered and is pending admin approval.
+
+You will receive a notification once your university is approved.
+
+Best regards,
+SmartSalone Team`;break;case"university_approved":r="University Registration Approved!",i=`Hi ${a.name},
+
+Great news! Your university "${a.universityName}" has been approved.
+
+You can now start issuing blockchain-verified certificates to students.
+
+Best regards,
+SmartSalone Team`;break;case"certificate_uploaded":r="Certificate Uploaded Successfully",i=`Hi ${a.studentName},
+
+Your certificate for ${a.degree} in ${a.fieldOfStudy} has been uploaded to SmartSalone.
+
+Blockchain Hash: ${a.blockchainHash}
+
+Your certificate is now pending verification by our admin team.
+
+Best regards,
+SmartSalone Team`;break;case"certificate_verified":r="Certificate Verified! 🎓",i=`Hi ${a.studentName},
+
+Congratulations! Your certificate has been verified and is now blockchain-certified.
+
+Degree: ${a.degree}
+Field: ${a.fieldOfStudy}
+Blockchain Hash: ${a.blockchainHash}
+
+You can now share your verified credentials with employers.
+
+Best regards,
+SmartSalone Team`;break;case"job_match":r=`New Job Match: ${a.jobTitle}`,i=`Hi ${a.graduateName},
+
+We found a job that matches your qualifications!
+
+Job Title: ${a.jobTitle}
+Company: ${a.company}
+Match Score: ${a.matchScore}%
+Location: ${a.location}
+
+Log in to your dashboard to view details and apply.
+
+Best regards,
+SmartSalone Team`;break;case"application_received":r=`New Application: ${a.jobTitle}`,i=`Hi,
+
+You have received a new application for ${a.jobTitle}.
+
+Candidate: ${a.candidateName}
+Match Score: ${a.matchScore}%
+
+Log in to your dashboard to review the candidate's verified credentials.
+
+Best regards,
+SmartSalone Team`;break;default:r="Notification from SmartSalone",i="You have a new notification."}return console.log(`Subject: ${r}`),console.log(`Body:
+${i}`),console.log("---"),!0}e.s(["sendEmail",()=>t])},13953,e=>{"use strict";var t=e.i(77179),a=e.i(72559),r=e.i(19526),i=e.i(67362),o=e.i(87568),n=e.i(15121),s=e.i(3868),l=e.i(93892),c=e.i(9779),d=e.i(61042),u=e.i(23574),p=e.i(88429),h=e.i(24660),m=e.i(50021),f=e.i(28871),g=e.i(53070),v=e.i(93695);e.i(71170);var b=e.i(50303),w=e.i(51007);e.i(43181);var y=e.i(69803),x=e.i(35807);let R={"High School":1,Associate:2,"Associate's":2,Bachelor:3,"Bachelor's":3,Master:4,"Master's":4,PhD:5,Doctorate:5};function S(e){for(let[t,a]of Object.entries(R))if(e.toLowerCase().includes(t.toLowerCase()))return a;return 0}async function C(e,t){let a=[];for(let r of t.filter(e=>"verified"===e.status)){let t=function(e,t){let a=0,r=0,i=t.requirements||{};if(r+=30,i.degreeLevel){let t=S(e.degree),r=S(i.degreeLevel);t>=r?a+=30:t===r-1&&(a+=15)}else a+=30;if(r+=30,i.fieldOfStudy&&Array.isArray(i.fieldOfStudy)){let r=e.field_of_study.toLowerCase();if(i.fieldOfStudy.filter(e=>r.includes(e.toLowerCase())||e.toLowerCase().includes(r)).length>0)a+=30;else{let e=t.title.toLowerCase();(e.includes(r)||r.includes(e.split(" ")[0]))&&(a+=20)}}else a+=30;return r+=20,i.minGPA?e.gpa>=i.minGPA?a+=20:e.gpa>=i.minGPA-.5&&(a+=10):e.gpa>=3.7?a+=20:e.gpa>=3.5?a+=15:e.gpa>=3?a+=10:a+=5,r+=20,"verified"===e.status&&(a+=20),Math.round(a/r*100)}(r,e);t>=50&&a.push({graduate_id:r.id,job_id:e.id,match_score:t,match_details:{degree_match:S(r.degree)>=S(e.requirements?.degreeLevel||"")?100:50,field_match:t,gpa_match:r.gpa>=(e.requirements?.minGPA||0)?100:50,overall_fit:t>=80?"Excellent":t>=70?"Good":"Fair"}})}return a.sort((e,t)=>t.match_score-e.match_score)}var j=e.i(2115),_=e.i(31859);async function I(e){try{let t=await (0,x.cookies)(),a=(0,y.createServerClient)("https://oswavocbtqknixenwnqz.supabase.co","eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9zd2F2b2NidHFrbml4ZW53bnF6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQzNzQzNjIsImV4cCI6MjA3OTk1MDM2Mn0.0pLlTYxm7FoERvBgK6wbiQhhHWIRU-PvL83s6PCIDuM",{cookies:{getAll:()=>t.getAll(),setAll:()=>{}}}),{data:{user:r}}=await a.auth.getUser();if(!r)return w.NextResponse.json({error:"Unauthorized"},{status:401});let{job_id:i}=await e.json();if(!i)return w.NextResponse.json({error:"Job ID is required"},{status:400});let{data:o}=await a.from("jobs").select("*").eq("id",i).single();if(!o)return w.NextResponse.json({error:"Job not found"},{status:404});let{data:n}=await a.from("certificates").select("*").eq("status","verified");if(!n||0===n.length)return w.NextResponse.json({matches:[]});let s=await C(o,n);if(s.length>0){let e=s.map(e=>({graduate_id:e.graduate_id,job_id:e.job_id,match_score:e.match_score,notified:!1})),{data:t,error:n}=await a.from("job_matches").upsert(e,{onConflict:"graduate_id,job_id"}).select();if(n)throw n;for(let e of s.slice(0,10))await (0,j.sendEmail)({to:"graduate@example.com",type:"job_match",data:{graduateName:"Graduate",jobTitle:o.title,company:o.company,matchScore:e.match_score,location:o.location}});return await (0,_.logAction)(r.id,"job_matches_generated","job",i,{count:t?.length||0}),w.NextResponse.json({matches:t,message:`Generated ${t?.length||0} matches`})}return w.NextResponse.json({matches:[],message:"No matches found"})}catch(e){return console.error("[v0] Match jobs error:",e),w.NextResponse.json({error:e.message},{status:500})}}e.s(["POST",()=>I],7380);var N=e.i(7380);let A=new t.AppRouteRouteModule({definition:{kind:a.RouteKind.APP_ROUTE,page:"/api/match-jobs/route",pathname:"/api/match-jobs",filename:"route",bundlePath:""},distDir:".next",relativeProjectDir:"",resolvedPagePath:"[project]/Desktop/CertiChain/app/api/match-jobs/route.ts",nextConfigOutput:"",userland:N}),{workAsyncStorage:E,workUnitAsyncStorage:k,serverHooks:T}=A;function $(){return(0,r.patchFetch)({workAsyncStorage:E,workUnitAsyncStorage:k})}async function O(e,t,r){A.isDev&&(0,i.addRequestMeta)(e,"devRequestTimingInternalsEnd",process.hrtime.bigint());let w="/api/match-jobs/route";w=w.replace(/\/index$/,"")||"/";let y=await A.prepare(e,t,{srcPage:w,multiZoneDraftMode:!1});if(!y)return t.statusCode=400,t.end("Bad Request"),null==r.waitUntil||r.waitUntil.call(r,Promise.resolve()),null;let{buildId:x,params:R,nextConfig:S,parsedUrl:C,isDraftMode:j,prerenderManifest:_,routerServerContext:I,isOnDemandRevalidate:N,revalidateOnlyGenerated:E,resolvedPathname:k,clientReferenceManifest:T,serverActionsManifest:$}=y,O=(0,l.normalizeAppPath)(w),M=!!(_.dynamicRoutes[O]||_.routes[k]),P=async()=>((null==I?void 0:I.render404)?await I.render404(e,t,C,!1):t.end("This page could not be found"),null);if(M&&!j){let e=!!_.routes[k],t=_.dynamicRoutes[O];if(t&&!1===t.fallback&&!e){if(S.experimental.adapterPath)return await P();throw new v.NoFallbackError}}let H=null;!M||A.isDev||j||(H="/index"===(H=k)?"/":H);let q=!0===A.isDev||!M,U=M&&!q;$&&T&&(0,n.setReferenceManifestsSingleton)({page:w,clientReferenceManifest:T,serverActionsManifest:$,serverModuleMap:(0,s.createServerModuleMap)({serverActionsManifest:$})});let L=e.method||"GET",D=(0,o.getTracer)(),F=D.getActiveScopeSpan(),B={params:R,prerenderManifest:_,renderOpts:{experimental:{authInterrupts:!!S.experimental.authInterrupts},cacheComponents:!!S.cacheComponents,supportsDynamicResponse:q,incrementalCache:(0,i.getRequestMeta)(e,"incrementalCache"),cacheLifeProfiles:S.cacheLife,waitUntil:r.waitUntil,onClose:e=>{t.on("close",e)},onAfterTaskError:void 0,onInstrumentationRequestError:(t,a,r)=>A.onRequestError(e,t,r,I)},sharedContext:{buildId:x}},z=new c.NodeNextRequest(e),J=new c.NodeNextResponse(t),Y=d.NextRequestAdapter.fromNodeNextRequest(z,(0,d.signalFromNodeResponse)(t));try{let n=async e=>A.handle(Y,B).finally(()=>{if(!e)return;e.setAttributes({"http.status_code":t.statusCode,"next.rsc":!1});let a=D.getRootSpanAttributes();if(!a)return;if(a.get("next.span_type")!==u.BaseServerSpan.handleRequest)return void console.warn(`Unexpected root span type '${a.get("next.span_type")}'. Please report this Next.js issue https://github.com/vercel/next.js`);let r=a.get("next.route");if(r){let t=`${L} ${r}`;e.setAttributes({"next.route":r,"http.route":r,"next.span_name":t}),e.updateName(t)}else e.updateName(`${L} ${w}`)}),s=!!(0,i.getRequestMeta)(e,"minimalMode"),l=async i=>{var o,l;let c=async({previousCacheEntry:a})=>{try{if(!s&&N&&E&&!a)return t.statusCode=404,t.setHeader("x-nextjs-cache","REVALIDATED"),t.end("This page could not be found"),null;let o=await n(i);e.fetchMetrics=B.renderOpts.fetchMetrics;let l=B.renderOpts.pendingWaitUntil;l&&r.waitUntil&&(r.waitUntil(l),l=void 0);let c=B.renderOpts.collectedTags;if(!M)return await (0,h.sendResponse)(z,J,o,B.renderOpts.pendingWaitUntil),null;{let e=await o.blob(),t=(0,m.toNodeOutgoingHttpHeaders)(o.headers);c&&(t[g.NEXT_CACHE_TAGS_HEADER]=c),!t["content-type"]&&e.type&&(t["content-type"]=e.type);let a=void 0!==B.renderOpts.collectedRevalidate&&!(B.renderOpts.collectedRevalidate>=g.INFINITE_CACHE)&&B.renderOpts.collectedRevalidate,r=void 0===B.renderOpts.collectedExpire||B.renderOpts.collectedExpire>=g.INFINITE_CACHE?void 0:B.renderOpts.collectedExpire;return{value:{kind:b.CachedRouteKind.APP_ROUTE,status:o.status,body:Buffer.from(await e.arrayBuffer()),headers:t},cacheControl:{revalidate:a,expire:r}}}}catch(t){throw(null==a?void 0:a.isStale)&&await A.onRequestError(e,t,{routerKind:"App Router",routePath:w,routeType:"route",revalidateReason:(0,p.getRevalidateReason)({isStaticGeneration:U,isOnDemandRevalidate:N})},I),t}},d=await A.handleResponse({req:e,nextConfig:S,cacheKey:H,routeKind:a.RouteKind.APP_ROUTE,isFallback:!1,prerenderManifest:_,isRoutePPREnabled:!1,isOnDemandRevalidate:N,revalidateOnlyGenerated:E,responseGenerator:c,waitUntil:r.waitUntil,isMinimalMode:s});if(!M)return null;if((null==d||null==(o=d.value)?void 0:o.kind)!==b.CachedRouteKind.APP_ROUTE)throw Object.defineProperty(Error(`Invariant: app-route received invalid cache entry ${null==d||null==(l=d.value)?void 0:l.kind}`),"__NEXT_ERROR_CODE",{value:"E701",enumerable:!1,configurable:!0});s||t.setHeader("x-nextjs-cache",N?"REVALIDATED":d.isMiss?"MISS":d.isStale?"STALE":"HIT"),j&&t.setHeader("Cache-Control","private, no-cache, no-store, max-age=0, must-revalidate");let u=(0,m.fromNodeOutgoingHttpHeaders)(d.value.headers);return s&&M||u.delete(g.NEXT_CACHE_TAGS_HEADER),!d.cacheControl||t.getHeader("Cache-Control")||u.get("Cache-Control")||u.set("Cache-Control",(0,f.getCacheControlHeader)(d.cacheControl)),await (0,h.sendResponse)(z,J,new Response(d.value.body,{headers:u,status:d.value.status||200})),null};F?await l(F):await D.withPropagatedContext(e.headers,()=>D.trace(u.BaseServerSpan.handleRequest,{spanName:`${L} ${w}`,kind:o.SpanKind.SERVER,attributes:{"http.method":L,"http.target":e.url}},l))}catch(t){if(t instanceof v.NoFallbackError||await A.onRequestError(e,t,{routerKind:"App Router",routePath:O,routeType:"route",revalidateReason:(0,p.getRevalidateReason)({isStaticGeneration:U,isOnDemandRevalidate:N})}),M)throw t;return await (0,h.sendResponse)(z,J,new Response(null,{status:500})),null}}e.s(["handler",()=>O,"patchFetch",()=>$,"routeModule",()=>A,"serverHooks",()=>T,"workAsyncStorage",()=>E,"workUnitAsyncStorage",()=>k],13953)}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__e9ed93db._.js.map

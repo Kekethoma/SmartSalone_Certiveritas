@@ -1,0 +1,319 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/certificates/[id]/verify",
+      "regex": "^/api/certificates/([^/]+?)/verify(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/certificates/(?<nxtPid>[^/]+?)/verify(?:/)?$"
+    },
+    {
+      "page": "/api/universities/[id]/approve",
+      "regex": "^/api/universities/([^/]+?)/approve(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/universities/(?<nxtPid>[^/]+?)/approve(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/admin/audit",
+      "regex": "^/admin/audit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/audit(?:/)?$"
+    },
+    {
+      "page": "/admin/certificates",
+      "regex": "^/admin/certificates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/certificates(?:/)?$"
+    },
+    {
+      "page": "/admin/health",
+      "regex": "^/admin/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/health(?:/)?$"
+    },
+    {
+      "page": "/admin/universities",
+      "regex": "^/admin/universities(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/universities(?:/)?$"
+    },
+    {
+      "page": "/admin/users",
+      "regex": "^/admin/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/users(?:/)?$"
+    },
+    {
+      "page": "/api/certificates",
+      "regex": "^/api/certificates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/certificates(?:/)?$"
+    },
+    {
+      "page": "/api/job-matches",
+      "regex": "^/api/job\\-matches(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/job\\-matches(?:/)?$"
+    },
+    {
+      "page": "/api/jobs",
+      "regex": "^/api/jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/jobs(?:/)?$"
+    },
+    {
+      "page": "/api/match-jobs",
+      "regex": "^/api/match\\-jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/match\\-jobs(?:/)?$"
+    },
+    {
+      "page": "/api/universities",
+      "regex": "^/api/universities(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/universities(?:/)?$"
+    },
+    {
+      "page": "/api/users",
+      "regex": "^/api/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/users(?:/)?$"
+    },
+    {
+      "page": "/api/webhooks/auth",
+      "regex": "^/api/webhooks/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/webhooks/auth(?:/)?$"
+    },
+    {
+      "page": "/auth/callback",
+      "regex": "^/auth/callback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/callback(?:/)?$"
+    },
+    {
+      "page": "/auth/login",
+      "regex": "^/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/login(?:/)?$"
+    },
+    {
+      "page": "/auth/register",
+      "regex": "^/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/register(?:/)?$"
+    },
+    {
+      "page": "/auth/sign-up-success",
+      "regex": "^/auth/sign\\-up\\-success(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/sign\\-up\\-success(?:/)?$"
+    },
+    {
+      "page": "/auth/verified",
+      "regex": "^/auth/verified(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/verified(?:/)?$"
+    },
+    {
+      "page": "/employer",
+      "regex": "^/employer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer(?:/)?$"
+    },
+    {
+      "page": "/employer/candidates",
+      "regex": "^/employer/candidates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/candidates(?:/)?$"
+    },
+    {
+      "page": "/employer/jobs",
+      "regex": "^/employer/jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/jobs(?:/)?$"
+    },
+    {
+      "page": "/employer/messages",
+      "regex": "^/employer/messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/messages(?:/)?$"
+    },
+    {
+      "page": "/employer/profile",
+      "regex": "^/employer/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/profile(?:/)?$"
+    },
+    {
+      "page": "/employer/settings",
+      "regex": "^/employer/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/settings(?:/)?$"
+    },
+    {
+      "page": "/employer/verify",
+      "regex": "^/employer/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/verify(?:/)?$"
+    },
+    {
+      "page": "/graduate",
+      "regex": "^/graduate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate(?:/)?$"
+    },
+    {
+      "page": "/graduate/applications",
+      "regex": "^/graduate/applications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate/applications(?:/)?$"
+    },
+    {
+      "page": "/graduate/certificates",
+      "regex": "^/graduate/certificates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate/certificates(?:/)?$"
+    },
+    {
+      "page": "/graduate/jobs",
+      "regex": "^/graduate/jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate/jobs(?:/)?$"
+    },
+    {
+      "page": "/graduate/messages",
+      "regex": "^/graduate/messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate/messages(?:/)?$"
+    },
+    {
+      "page": "/graduate/profile",
+      "regex": "^/graduate/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate/profile(?:/)?$"
+    },
+    {
+      "page": "/graduate/settings",
+      "regex": "^/graduate/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/graduate/settings(?:/)?$"
+    },
+    {
+      "page": "/jobs",
+      "regex": "^/jobs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/jobs(?:/)?$"
+    },
+    {
+      "page": "/university",
+      "regex": "^/university(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/university(?:/)?$"
+    },
+    {
+      "page": "/university/alumni",
+      "regex": "^/university/alumni(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/university/alumni(?:/)?$"
+    },
+    {
+      "page": "/university/analytics",
+      "regex": "^/university/analytics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/university/analytics(?:/)?$"
+    },
+    {
+      "page": "/university/bulk-upload",
+      "regex": "^/university/bulk\\-upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/university/bulk\\-upload(?:/)?$"
+    },
+    {
+      "page": "/university/certificates",
+      "regex": "^/university/certificates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/university/certificates(?:/)?$"
+    },
+    {
+      "page": "/university/upload",
+      "regex": "^/university/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/university/upload(?:/)?$"
+    },
+    {
+      "page": "/verify",
+      "regex": "^/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/verify(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

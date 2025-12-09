@@ -1,0 +1,11 @@
+{
+  "/auth/login/page": "app/auth/login/page.js",
+  "/graduate/applications/page": "app/graduate/applications/page.js",
+  "/graduate/certificates/page": "app/graduate/certificates/page.js",
+  "/graduate/jobs/page": "app/graduate/jobs/page.js",
+  "/graduate/messages/page": "app/graduate/messages/page.js",
+  "/graduate/page": "app/graduate/page.js",
+  "/graduate/profile/page": "app/graduate/profile/page.js",
+  "/graduate/settings/page": "app/graduate/settings/page.js",
+  "/page": "app/page.js"
+}

@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__e23d147c._.js")
+R.c("server/chunks/ssr/9ad6a_next_dist_9ec3c780._.js")
+R.c("server/chunks/ssr/9ad6a_next_dist_esm_build_templates_app-page_ec8e084c.js")
+R.c("server/chunks/ssr/[root-of-the-server]__701ac2e7._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__9419e7fe._.js")
+R.c("server/chunks/ssr/9ad6a_next_dist_b2d0d384._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__59845812._.js")
+R.c("server/chunks/ssr/9ad6a_next_dist_client_components_a44d04c5._.js")
+R.c("server/chunks/ssr/9ad6a_next_dist_client_components_builtin_forbidden_b0224287.js")
+R.c("server/chunks/ssr/Desktop_CertiChain__next-internal_server_app__not-found_page_actions_34a78e9b.js")
+R.m(66495)
+module.exports=R.m(66495).exports

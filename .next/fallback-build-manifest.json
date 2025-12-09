@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/gfY1hrrAo4luCmMup6AJD/_ssgManifest.js",
+    "static/gfY1hrrAo4luCmMup6AJD/_buildManifest.js"
+  ],
+  "rootMainFiles": []
+}
