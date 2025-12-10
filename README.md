@@ -1,6 +1,6 @@
-# CertiChain - Certificate Verification Platform
+# SmartSalone Certiveritas - Certificate Verification Platform
 
-A blockchain-verified certificate management and job-matching platform built with Next.js, Supabase, and AI-powered matching.
+**SmartSalone Certiveritas** is a blockchain-verified certificate management and job-matching platform built with Next.js, Supabase, and AI-powered matching, designed for Sierra Leone's education and employment ecosystem.
 
 ## Features
 
